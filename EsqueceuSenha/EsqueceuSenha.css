@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif; 
+}
+
+/* Fundo padrão com imagem centralizada */
+body {
+  background-image: url(../fds.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column; 
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh; 
+  padding: 20px;
+}
+
+
+.menu-superior {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.8); 
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.menu-superior a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+ 
+}
+
+.menu-superior a:hover {
+  color: #ffff00;
+}
+
+
+/* Card protagonista roxo unificado com o seu .esqueci */
+.card-container, .esqueci {
+  background-color: #1b162b;
+  width: 100%;
+  max-width: 500px; 
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+  margin: 20px auto 0 auto;
+}
+
+.header-projeto {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Título em amarelo */
+.fort {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #ffff00;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+/* Container de borda roxa */
+.menu-botoes {
+  width: 100%;
+  border: 1px solid #31274c;
+  border-radius: 15px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  background-color: transparent;
+}
+
+/* Campos de entrada */
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label {
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-align: left;
+  width: 100%;
+}
+
+.campo input {
+  padding: 14px;
+  border: 1px solid #31274c;
+  border-radius: 8px;
+  background-color: #251f3a;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  width: 100%;
+}
+
+.campo input:focus {
+  border-color: #007bff;
+}
+
+.esqueci button {
+  width: 100%;
+  background-color: #007bff;
+  color: white; 
+  border: none;
+  font-weight: bold;
+  font-size: 1.05rem;
+  padding: 18px;
+  border-radius: 12px;
+
+}
+
+
+
+
+.links-retorno {
+  text-align: center;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.links-retorno h3 {
+  color: #b9b6c3;
+  font-size: 0.95rem;
+  font-weight: normal;
+}
+
+.links-retorno a {
+  color: #007bff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.links-retorno a:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}

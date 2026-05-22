@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif; 
+}
+nav{ 
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 900px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.8); /* Preto com leve transparência */
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+
+body {
+  background-image: url(../fds.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Card protagonista roxo */
+.card-container {
+  background-color: #1b162b;
+  width: 100%;
+  max-width: 500px; /* Largura ideal para a caixinha de login */
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.header-projeto {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Título amarelo estilo Fortnite */
+.fort {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #ffff00;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+/* Container com a borda roxa  */
+.menu-botoes {
+  width: 100%;
+  border: 1px solid #31274c;
+  border-radius: 15px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  background-color: transparent;
+}
+
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campo label {
+  color: white;
+  font-weight: bold;
+ 
+}
+
+.campo input {
+  padding: 14px;
+  border: 1px solid #31274c;
+  border-radius: 8px;
+  background-color: #251f3a;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+}
+
+.campo input:focus {
+  border-color: #007bff;
+}
+
+/* Checkbox "Lembrar-me" */
+.campo-lembrar {
+  display: flex;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.campo-lembrar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+
+.enviar {
+  width: 100%;
+  background-color: #007bff;
+  color: white; 
+  border: none;
+  font-weight: bold;
+  font-size: 1.05rem;
+  padding: 18px;
+  border-radius: 12px;
+ 
+}
+
+
+

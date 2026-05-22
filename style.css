@@ -1,0 +1,95 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif; 
+}
+
+/* Fundo Roxo */
+body {
+  background-image: url(fds.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100px;
+  padding: 20px;
+  
+
+  
+}
+.fort{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+/* card protagonista */
+.card-container {
+  background-color: #1b162b;
+  width: 100%;
+  max-width: 900px; 
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+    
+}
+
+
+.header-projeto {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.logo {
+
+}
+
+/*  Fortnite */
+.header-projeto h1 {
+  color: #ffff00;
+  font-weight: bold;
+}
+
+/* Container Borda Roxa  */
+.menu-botoes {
+  width: 100%;
+  max-width: 700px;
+  border: 1px solid #31274c;
+  border-radius: 15px;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+  background-color: transparent;
+}
+
+
+.menu-botoes a {
+  display: block;
+  text-align: center;
+  background-color: #007bff;
+  color: white; 
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.05rem;
+  padding: 18px;
+  border-radius: 12px;
+  transition: background-color 0.2s ease;
+}
+.butao{
+  padding:20px ;
+  
+}
+.rodape{
+ background-color:#31274c ;
+ color: #ffff00;
+ text-decoration: none;
+ padding: 10px;
+}
+
